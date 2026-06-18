@@ -43,7 +43,7 @@ function App() {
                   name: "subjects",
                   list: "/subjects",
                   create: "/subjects/create",
-                  meta: { label: "subjets", icon: <BookOpen /> },
+                  meta: { label: "subjects", icon: <BookOpen /> },
                 },
               ]}
             >

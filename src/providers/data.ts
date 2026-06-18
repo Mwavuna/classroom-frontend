@@ -5,7 +5,7 @@ import {
   GetListResponse,
 } from "@refinedev/core";
 
-import { MOCK_SUBJECTS } from "@/providers/constants.ts";
+import { MOCK_SUBJECTS } from "../constants/index.ts";
 
 export const dataProvider: DataProvider = {
   getList: async <TData extends BaseRecord = BaseRecord>({

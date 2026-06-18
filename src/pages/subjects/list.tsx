@@ -1,7 +1,7 @@
 import React, { useMemo, useState } from "react";
 import { ListView } from "@/components/refine-ui/views/list-view.tsx";
 import { Breadcrumb } from "@/components/refine-ui/layout/breadcrumb.tsx";
-import { Search, SearchIcon } from "lucide-react";
+import { Search } from "lucide-react";
 import {
   Select,
   SelectContent,
@@ -44,7 +44,7 @@ const SubjectsList = () => {
           id: "department",
           accessorKey: "department",
           size: 100,
-          header: () => <p className="column-title ml-2">Code</p>,
+          header: () => <p className="column-title ml-2">Department</p>,
           cell: ({ getValue }) => (
             <Badge variant="secondary">{getValue<string>()}</Badge>
           ),
@@ -53,7 +53,7 @@ const SubjectsList = () => {
           id: "description",
           accessorKey: "description",
           size: 100,
-          header: () => <p className="column-title ml-2">Code</p>,
+          header: () => <p className="column-title ml-2">Description</p>,
           cell: ({ getValue }) => (
             <span className="text-foreground">{getValue<string>()}</span>
           ),
