@@ -9,7 +9,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select.tsx";
-import { DEPARTMENTS, DEPARTMENTS_OPTIONS } from "@/constants";
+import { DEPARTMENTS, DEPARTMENT_OPTIONS } from "@/constants";
 import Create from "@/pages/subjects/create.tsx";
 import { CreateButton } from "@/components/refine-ui/buttons/create.tsx";
 import { DataTable } from "@/components/refine-ui/data-table/data-table.tsx";
@@ -42,7 +42,7 @@ const SubjectsList = () => {
         },
         {
           id: "department",
-          accessorKey: "department",
+          accessorKey: "department.name",
           size: 100,
           header: () => <p className="column-title ml-2">Department</p>,
           cell: ({ getValue }) => (
@@ -110,7 +110,7 @@ const SubjectsList = () => {
               </SelectTrigger>
               <SelectContent>
                 <SelectItem value="all">All Departments</SelectItem>
-                {DEPARTMENTS_OPTIONS.map((department) => (
+                {DEPARTMENT_OPTIONS.map((department) => (
                   <SelectItem value={department.value}>
                     {department.label}
                   </SelectItem>
